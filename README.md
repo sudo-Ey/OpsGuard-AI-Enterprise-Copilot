@@ -182,3 +182,10 @@ export TAVILY_API_KEY="your_tavily_key"
 - **Dynamic SOP Ingestion:** Add `RecursiveCharacterTextSplitter` and a PDF/DOCX upload panel to re-index multi-page enterprise policies in ChromaDB.
 - **Live ITSM & Email Integration:** Connect via webhooks to ServiceNow / Jira Service Management and dispatch real emails via Microsoft Graph.
 - **Persistent Telemetry:** Store traces, token costs, and approval logs in PostgreSQL or LangSmith.
+---
+
+## Program Attribution
+
+This project was developed and submitted under the umbrella of **SDAIA Academy**.
+
+- **SDAIA Academy GitHub:** [SDAIA Academy Repository](<PASTE_SDAIA_ACADEMY_GITHUB_LINK_HERE>)
