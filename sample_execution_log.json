@@ -1,0 +1,56 @@
+{
+  "generated_at_riyadh": "2026-12-31 11:33:31",
+  "category": "Hardware & Assets",
+  "severity": "High",
+  "review_score": 9,
+  "pii_masked": [
+    "EMAIL (1 redacted)",
+    "PHONE (1 redacted)"
+  ],
+  "approval_status": "READY_FOR_EXECUTION",
+  "total_duration_sec": 4.95,
+  "execution_logs": [
+    {
+      "timestamp_riyadh": "2026-12-31 11:32:05",
+      "agent": "0. Security Guardrails",
+      "status": "PASSED",
+      "duration_sec": 0.0,
+      "details": "Sanitized ticket; PII masked: ['EMAIL (1 redacted)', 'PHONE (1 redacted)']"
+    },
+    {
+      "timestamp_riyadh": "2026-12-31 11:32:05",
+      "agent": "1. Employee Intake Agent",
+      "status": "COMPLETED",
+      "duration_sec": 0.49,
+      "details": "Structured ticket created: Laptop LAP-1042 won't boot after battery failure \u2013 replacement needed"
+    },
+    {
+      "timestamp_riyadh": "2026-12-31 11:32:06",
+      "agent": "2. Triage & Planner Agent",
+      "status": "COMPLETED",
+      "duration_sec": 0.46,
+      "details": "Category: Hardware & Assets | Severity: High | Human Approval Required: False"
+    },
+    {
+      "timestamp_riyadh": "2026-12-31 11:32:08",
+      "agent": "3. Diagnostics Worker Agent",
+      "status": "COMPLETED",
+      "duration_sec": 2.39,
+      "details": "Attempt #1 | Tools used: 3 | Errors/Fallbacks: 0"
+    },
+    {
+      "timestamp_riyadh": "2026-12-31 11:32:09",
+      "agent": "4. QA & Compliance Reviewer",
+      "status": "APPROVED",
+      "duration_sec": 0.45,
+      "details": "Score: 9/10 \u2014 Passed QA & Compliance check."
+    },
+    {
+      "timestamp_riyadh": "2026-12-31 11:32:10",
+      "agent": "5. Resolution Reporter Agent",
+      "status": "COMPLETED",
+      "duration_sec": 1.15,
+      "details": "Generated 3-Step Runbook, Top-4 Recommendations & Employee Email | Gate: READY_FOR_EXECUTION"
+    }
+  ]
+}
